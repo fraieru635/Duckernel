@@ -12,6 +12,7 @@ $$$$$$$  |\$$$$$$  |\$$$$$$$\ $$ | \$$\ \$$$$$$$\ $$ |      $$ |  $$ |\$$$$$$$\ 
                                                                                     
                                                                                     
 ```
+![logo](https://www.iconsdb.com/icons/preview/white/duck-xxl.png)
 ### includes:
  - filesystem = FAT32
  - interrupts
@@ -23,7 +24,10 @@ $$$$$$$  |\$$$$$$  |\$$$$$$$\ $$ | \$$\ \$$$$$$$\ $$ |      $$ |  $$ |\$$$$$$$\ 
 
 # Work in progress:
  - uefi
- - actual filesystem structure
  - syscalls
 # Warning:
  Suports only BIOS
+
+# Changelog:
+ - added fs structure with bin,etc,tmp
+ - added nameMalloc lib
