@@ -31,3 +31,8 @@ $$$$$$$  |\$$$$$$  |\$$$$$$$\ $$ | \$$\ \$$$$$$$\ $$ |      $$ |  $$ |\$$$$$$$\ 
 # Changelog:
  - added fs structure with bin,etc,tmp
  - added nameMalloc lib
+
+## funding:
+<a href="https://www.buymeacoffee.com/serban_matei"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a tea&emoji=🫖&slug=serban_matei&button_colour=FFDD00&font_colour=000000&font_family=Comic&outline_colour=000000&coffee_colour=ffffff" /></a>
+
+thank you for the support!!!
