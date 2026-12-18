@@ -32,6 +32,3 @@ $$$$$$$  |\$$$$$$  |\$$$$$$$\ $$ | \$$\ \$$$$$$$\ $$ |      $$ |  $$ |\$$$$$$$\ 
  - added fs structure with bin,etc,tmp
  - added nameMalloc lib
 
-## funding:
-<a href="https://www.buymeacoffee.com/serban_matei" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
-- thank you for your support🍵
