@@ -30,5 +30,5 @@ $$$$$$$  |\$$$$$$  |\$$$$$$$\ $$ | \$$\ \$$$$$$$\ $$ |      $$ |  $$ |\$$$$$$$\ 
 
 # Changelog:
  - added fs structure with bin,etc,tmp
- - added nameMalloc lib
+ - removed nameMalloc lib because of bugs
 
